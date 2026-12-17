@@ -36,4 +36,5 @@
   <a href="https://www.linkedin.com/in/kreativeafaq/"><img src="./assets/btn-linkedin.svg" width="176" alt="LinkedIn"></a>
   <a href="https://www.upwork.com/freelancers/kreativeafaq"><img src="./assets/btn-upwork.svg" width="176" alt="Upwork"></a>
   <a href="https://www.kreativecreators.com"><img src="./assets/btn-website.svg" width="176" alt="Website"></a>
+  <a href="mailto:kreative.afaqhaider@gmail.com"><img src="./assets/btn-email.svg" width="176" alt="Email"></a>
 </p>

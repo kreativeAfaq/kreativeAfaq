@@ -96,5 +96,6 @@ export default {
     { file: 'btn-linkedin', label: 'LinkedIn' },
     { file: 'btn-upwork', label: 'Upwork' },
     { file: 'btn-website', label: 'Website' },
+    { file: 'btn-email', label: 'Email' },
   ],
 };
