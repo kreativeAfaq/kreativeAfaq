@@ -1,0 +1,23 @@
+{
+  "name": "github-profile",
+  "private": true,
+  "type": "module",
+  "description": "Generated SVG panels for my GitHub profile README",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "telemetry": "node scripts/telemetry.mjs",
+    "atlas": "node scripts/make-atlas.mjs",
+    "globe": "node scripts/make-globe.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/chakra-petch": "^5.3.1",
+    "@fontsource/michroma": "^5.3.1",
+    "d3-geo": "^3.1.2",
+    "opentype.js": "^2.0.2",
+    "topojson-client": "^3.1.0",
+    "world-atlas": "^2.0.2"
+  }
+}

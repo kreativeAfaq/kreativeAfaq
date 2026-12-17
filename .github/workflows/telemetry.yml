@@ -1,0 +1,44 @@
+name: Telemetry
+
+# Redraws assets/telemetry.svg from the contribution calendar once a day.
+# Run it once by hand after the first push: Actions > Telemetry > Run workflow.
+
+on:
+  schedule:
+    - cron: '23 2 * * *' # 02:23 UTC, 07:23 in Islamabad
+  workflow_dispatch:
+  push:
+    branches: [main, master]
+    paths:
+      - 'scripts/**'
+      - '.github/workflows/telemetry.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: telemetry
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Draw the contribution panel
+        run: node scripts/telemetry.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit the panel if it changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/telemetry.svg
+          if git diff --cached --quiet; then
+            echo "No change."
+          else
+            git commit -m "Refresh contribution telemetry"
+            git push
+          fi
