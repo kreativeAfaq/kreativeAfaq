@@ -1,9 +1,6 @@
 <!--
   Profile README. The panels are SVGs in ./assets, generated from
   profile.config.mjs (see scripts/README.md for how to edit and rebuild).
-
-  One thing to finish by hand: put your own links on the three buttons at
-  the bottom of this file.
 -->
 
 <p align="center">
@@ -35,9 +32,8 @@
   <img src="./assets/closing.svg" width="832" alt="Open to remote work and new builds. I work UK and EU business hours.">
 </p>
 
-<!-- Replace these three links with your own. -->
 <p align="center">
-  <a href="https://www.linkedin.com/in/your-handle"><img src="./assets/btn-linkedin.svg" width="176" alt="LinkedIn"></a>
-  <a href="mailto:you@example.com"><img src="./assets/btn-email.svg" width="176" alt="Email"></a>
-  <a href="https://www.upwork.com/freelancers/your-profile"><img src="./assets/btn-upwork.svg" width="176" alt="Upwork"></a>
+  <a href="https://www.linkedin.com/in/kreativeafaq/"><img src="./assets/btn-linkedin.svg" width="176" alt="LinkedIn"></a>
+  <a href="https://www.upwork.com/freelancers/kreativeafaq"><img src="./assets/btn-upwork.svg" width="176" alt="Upwork"></a>
+  <a href="https://www.kreativecreators.com"><img src="./assets/btn-website.svg" width="176" alt="Website"></a>
 </p>

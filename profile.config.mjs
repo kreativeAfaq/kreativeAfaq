@@ -94,7 +94,7 @@ export default {
   // One button image per entry. Point them at your pages in README.md.
   buttons: [
     { file: 'btn-linkedin', label: 'LinkedIn' },
-    { file: 'btn-email', label: 'Email' },
     { file: 'btn-upwork', label: 'Upwork' },
+    { file: 'btn-website', label: 'Website' },
   ],
 };
